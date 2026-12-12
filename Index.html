@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطور الحواسيب وكفاءة الطاقة | مخطط زمني مصوّر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- رأس الصفحة -->
+  <header class="hero">
+    <div class="container">
+      <span class="hero-tag">مشروع تطور الحوسبة • قانون كومي (Koomey's Law)</span>
+      <h1>رحلة تطور الحواسيب وكفاءة الطاقة</h1>
+      <p>
+        مخطط زمني مصوّر يستعرض التحول التاريخي في مكونات الحاسوب من الأربعينيات حتى اليوم، وكيف انخفضت الطاقة المستهلكة لكل عملية حسابية بأكثر من <strong>10 مليار مرة</strong>.
+      </p>
+
+      <!-- إحصائيات سريعة -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num">5</span>
+          <span class="stat-label">حقب تكنولوجية رئيسية</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">~1.6 سنة</span>
+          <span class="stat-label">معدل تضاعف كفاءة الطاقة</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">10⁻¹² J</span>
+          <span class="stat-label">طاقة العملية الواحدة اليوم</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- شريط الفلترة التفاعلي -->
+    <nav class="filter-bar" aria-label="تصفية المراحل الزمنية">
+      <button class="filter-btn active" data-filter="all">عرض كل الحقب</button>
+      <button class="filter-btn" data-filter="tubes">1. الصمامات المفرغة</button>
+      <button class="filter-btn" data-filter="transistor">2. الترانزستور</button>
+      <button class="filter-btn" data-filter="ic">3. الدوائر المتكاملة</button>
+      <button class="filter-btn" data-filter="micro">4. المعالجات الدقيقة</button>
+      <button class="filter-btn" data-filter="modern">5. العصر الحديث</button>
+    </nav>
+
+    <!-- المخطط الزمني المصوّر (Timeline) -->
+    <section class="timeline" id="timeline">
+
+      <!-- الحقبة 1 -->
+      <article class="timeline-item" data-era="tubes">
+        <div class="timeline-marker"><span>1</span></div>
+        <div class="card">
+          <div class="card-header era-1">
+            <span class="era-badge">الأربعينيات (1940s)</span>
+            <svg class="era-icon" viewBox="0 0 64 64" fill="none">
+              <rect x="20" y="10" width="24" height="36" rx="12" stroke="currentColor" stroke-width="3" fill="currentColor" fill-opacity="0.15"/>
+              <line x1="28" y1="22" x2="28" y2="46" stroke="currentColor" stroke-width="2"/>
+              <line x1="36" y1="22" x2="36" y2="46" stroke="currentColor" stroke-width="2"/>
+              <path d="M26 24 Q32 16 38 24" stroke="currentColor" stroke-width="2" fill="none"/>
+              <rect x="18" y="46" width="28" height="6" rx="2" fill="currentColor" fill-opacity="0.6"/>
+              <line x1="25" y1="52" x2="25" y2="58" stroke="currentColor" stroke-width="2"/>
+              <line x1="32" y1="52" x2="32" y2="58" stroke="currentColor" stroke-width="2"/>
+              <line x1="39" y1="52" x2="39" y2="58" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h2>الصمامات المفرغة (Vacuum Tubes)</h2>
+            <p>
+              اعتمدت الحواسيب الأولى مثل <strong>ENIAC</strong> على آلاف الأنابيب الزجاجية المفرغة لتمرير الإشارات. كانت ضخمة بحجم الغرف وتحتاج تسخيناً مستمراً فتستهلك كهرباء هائلة.
+            </p>
+            <div class="energy-panel">
+              <div class="energy-header">
+                <span>⚡ الطاقة لكل عملية حسابية</span>
+                <span class="energy-value">~ 0.05 جول / عملية</span>
+              </div>
+              <p class="energy-desc">
+                استهلك ENIAC قرابة <strong>150 كيلوواط</strong> لتنفيذ 5,000 عملية فقط في الثانية، حيث تحولت معظم الطاقة إلى حرارة مهدرة.
+              </p>
+              <div class="progress-wrap">
+                <div class="progress-info"><span>مؤشر كفاءة الطاقة</span><span>5%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="--w: 5%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- الحقبة 2 -->
+      <article class="timeline-item" data-era="transistor">
+        <div class="timeline-marker"><span>2</span></div>
+        <div class="card">
+          <div class="card-header era-2">
+            <span class="era-badge">الخمسينيات (1950s)</span>
+            <svg class="era-icon" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="26" r="14" stroke="currentColor" stroke-width="3" fill="currentColor" fill-opacity="0.15"/>
+              <line x1="26" y1="18" x2="26" y2="34" stroke="currentColor" stroke-width="3"/>
+              <line x1="26" y1="23" x2="38" y2="18" stroke="currentColor" stroke-width="2"/>
+              <line x1="26" y1="29" x2="38" y2="34" stroke="currentColor" stroke-width="2"/>
+              <line x1="22" y1="40" x2="22" y2="56" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="32" y1="40" x2="32" y2="56" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="42" y1="40" x2="42" y2="56" stroke="currentColor" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h2>الترانزستور (Transistors)</h2>
+            <p>
+              حلّ الترانزستور المصنوع من أشباه الموصلات محل الصمامات الزجاجية، مما ألغى الحاجة لتسخين الفتائل وقلّل حجم الحواسيب واستهلاكها للطاقة بشكل جذري.
+            </p>
+            <div class="energy-panel">
+              <div class="energy-header">
+                <span>⚡ الطاقة لكل عملية حسابية</span>
+                <span class="energy-value">~ 10⁻⁵ جول (10 ميكروجول)</span>
+              </div>
+              <p class="energy-desc">
+                قفزت الكفاءة بحوالي <strong>1,000 ضعف</strong> مقارنة بالصمامات المفرغة بفضل سرعة التبديل العالية وانخفاض الفاقد الحراري.
+              </p>
+              <div class="progress-wrap">
+                <div class="progress-info"><span>مؤشر كفاءة الطاقة</span><span>24%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="--w: 24%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- الحقبة 3 -->
+      <article class="timeline-item" data-era="ic">
+        <div class="timeline-marker"><span>3</span></div>
+        <div class="card">
+          <div class="card-header era-3">
+            <span class="era-badge">الستينيات (1960s)</span>
+            <svg class="era-icon" viewBox="0 0 64 64" fill="none">
+              <rect x="18" y="14" width="28" height="36" rx="4" stroke="currentColor" stroke-width="3" fill="currentColor" fill-opacity="0.15"/>
+              <circle cx="32" cy="21" r="2.5" fill="currentColor"/>
+              <path d="M10 20H18 M10 28H18 M10 36H18 M10 44H18 M46 20H54 M46 28H54 M46 36H54 M46 44H54" stroke="currentColor" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h2>الدوائر المتكاملة (Integrated Circuits)</h2>
+            <p>
+              تم دمج عشرات ثم آلاف الترانزستورات والمقاومات على رقاقة سيليكون واحدة، مما قصر المسافة التي تقطعها الإشارة الكهربائية وخفّض الفاقد الناتج عن الأسلاك.
+            </p>
+            <div class="energy-panel">
+              <div class="energy-header">
+                <span>⚡ الطاقة لكل عملية حسابية</span>
+                <span class="energy-value">~ 10⁻⁷ جول (100 نانوجول)</span>
+              </div>
+              <p class="energy-desc">
+                تقليص حجم الدوائر وتقريب المسافات بين المكونات قلل المقاومة الكهربائية ورفع عدد العمليات المنفذة لكل واط.
+              </p>
+              <div class="progress-wrap">
+                <div class="progress-info"><span>مؤشر كفاءة الطاقة</span><span>48%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="--w: 48%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- الحقبة 4 -->
+      <article class="timeline-item" data-era="micro">
+        <div class="timeline-marker"><span>4</span></div>
+        <div class="card">
+          <div class="card-header era-4">
+            <span class="era-badge">السبعينيات والثمانينيات (1970s-1980s)</span>
+            <svg class="era-icon" viewBox="0 0 64 64" fill="none">
+              <rect x="16" y="16" width="32" height="32" rx="4" stroke="currentColor" stroke-width="3" fill="currentColor" fill-opacity="0.15"/>
+              <rect x="24" y="24" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+              <path d="M22 10V16 M32 10V16 M42 10V16 M22 48V54 M32 48V54 M42 48V54 M10 22H16 M10 32H16 M10 42H16 M48 22H54 M48 32H54 M48 42H54" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h2>المعالجات الدقيقة (Microprocessors)</h2>
+            <p>
+              بدايةً من معالج <strong>Intel 4004</strong> (1971)، جُمعت وحدة المعالجة المركزية (CPU) بالكامل على شريحة واحدة، ومع انتشار تقنية <strong>CMOS</strong> انخفض استهلاك الطاقة في وضع السكون.
+            </p>
+            <div class="energy-panel">
+              <div class="energy-header">
+                <span>⚡ الطاقة لكل عملية حسابية</span>
+                <span class="energy-value">~ 10⁻⁹ جول (1 نانوجول)</span>
+              </div>
+              <p class="energy-desc">
+                معمارية <strong>CMOS</strong> تستهلك الطاقة بشكل أساسي لحظة تبديل الإشارة (من 0 إلى 1) وليس طوال الوقت، مما ضاعف الكفاءة.
+              </p>
+              <div class="progress-wrap">
+                <div class="progress-info"><span>مؤشر كفاءة الطاقة</span><span>75%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="--w: 75%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- الحقبة 5 -->
+      <article class="timeline-item" data-era="modern">
+        <div class="timeline-marker"><span>5</span></div>
+        <div class="card">
+          <div class="card-header era-5">
+            <span class="era-badge">الألفية حتى اليوم (2000s - 2026)</span>
+            <svg class="era-icon" viewBox="0 0 64 64" fill="none">
+              <rect x="14" y="14" width="36" height="36" rx="6" stroke="currentColor" stroke-width="3" fill="currentColor" fill-opacity="0.15"/>
+              <circle cx="25" cy="25" r="3" fill="currentColor"/>
+              <circle cx="39" cy="25" r="3" fill="currentColor"/>
+              <circle cx="25" cy="39" r="3" fill="currentColor"/>
+              <circle cx="39" cy="39" r="3" fill="currentColor"/>
+              <rect x="25" y="25" width="14" height="14" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h2>المعالجات الحديثة متعددة الأنوية (اليوم)</h2>
+            <p>
+              رقائق بدقة تصنيع متناهية الصغر (3nm و 2nm) تضم عشرات المليارات من الترانزستورات، مع تقسيم الأنوية بين أنوية أداء وأنوية موفرة للطاقة ومسرّعات ذكاء اصطناعي (NPU).
+            </p>
+            <div class="energy-panel">
+              <div class="energy-header">
+                <span>⚡ الطاقة لكل عملية حسابية</span>
+                <span class="energy-value">~ 10⁻¹² جول (1 بيكوجول)</span>
+              </div>
+              <p class="energy-desc">
+                تحسنت كفاءة الطاقة بأكثر من <strong>10 مليار مرة</strong> مقارنة بحواسيب الأربعينيات، مع إيقاف تشغيل أجزاء الرقاقة غير المستخدمة لحظياً.
+              </p>
+              <div class="progress-wrap">
+                <div class="progress-info"><span>مؤشر كفاءة الطاقة</span><span>99%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="--w: 99%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- رسم بياني بصري + جدول ملخص -->
+    <section class="summary-section">
+      <div class="summary-header">
+        <h2>📊 ملخص مقارنة كفاءة الطاقة عبر الحقب</h2>
+        <p>مقارنة مباشرة توضح التطور في المكون الأساسي، الطاقة المستهلكة لكل عملية، وعامل التحسن.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>الحقبة الزمنية</th>
+              <th>التقنية الأساسية</th>
+              <th>الطاقة لكل عملية حسابية</th>
+              <th>العامل الرئيسي لتحسين الكفاءة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>الأربعينيات (1940s)</strong></td>
+              <td>الصمامات المفرغة</td>
+              <td class="ltr-cell">~ 0.05 J</td>
+              <td>نقطة البداية (تسخين مستمر وفقد حراري ضخم)</td>
+            </tr>
+            <tr>
+              <td><strong>الخمسينيات (1950s)</strong></td>
+              <td>الترانزستور</td>
+              <td class="ltr-cell">~ 10⁻⁵ J</td>
+              <td>الاستغناء عن الفتائل الزجاجية وتقليل الجهد</td>
+            </tr>
+            <tr>
+              <td><strong>الستينيات (1960s)</strong></td>
+              <td>الدوائر المتكاملة (IC)</td>
+              <td class="ltr-cell">~ 10⁻⁷ J</td>
+              <td>دمج المكونات وتقصير مسارات التوصيل</td>
+            </tr>
+            <tr>
+              <td><strong>السبعينيات (1970s)</strong></td>
+              <td>المعالجات الدقيقة (CMOS)</td>
+              <td class="ltr-cell">~ 10⁻⁹ J</td>
+              <td>سحب الطاقة فقط لحظة تبديل الحالة المنطقية</td>
+            </tr>
+            <tr>
+              <td><strong>العصر الحديث (اليوم)</strong></td>
+              <td>معالجات النانومتر (SoC / NPU)</td>
+              <td class="ltr-cell">~ 10⁻¹² J</td>
+              <td>تصغير الترانزستور للنانومتر وتعدد الأنوية الذكية</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>مخطط زمني تعليمي حول تطور الحواسيب وكفاءة الطاقة لكل عملية حسابية</p>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const timelineItems = document.querySelectorAll('.timeline-item');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const selected = btn.dataset.filter;
+        timelineItems.forEach(item => {
+          if (selected === 'all' || item.dataset.era === selected) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
